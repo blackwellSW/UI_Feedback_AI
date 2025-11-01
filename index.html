@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI UI/UX 피드백</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI 기반 UI/UX 피드백 생성기</h1>
+        <p>분석하고 싶은 웹사이트 스크린샷을 업로드하세요.</p>
+        
+        <input type="file" id="imageUploader" accept="image/png, image/jpeg">
+        
+        <div class="preview-container">
+            <img id="imagePreview" src="" alt="업로드 이미지 미리보기">
+        </div>
+
+        <button id="analyzeButton">분석 시작!</button>
+        
+        <div id="loader" class="loader" style="display: none;"></div>
+        
+        <h2>분석 결과</h2>
+        <div id="resultText" class="result-box">
+            <p>여기에 AI의 피드백이 표시됩니다.</p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
